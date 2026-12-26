@@ -1,0 +1,1567 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>南京元旦三日自驾行程单（2027/1/1–1/3）</title>
+<style>
+:root{
+  --ink:#141413; --paper:#faf9f5; --surface:#ffffff; --muted:#6b6a65;
+  --line:#e8e6dc; --line-strong:#d3d0c5; --terracotta:#d97757;
+  --blue:#6a9bcc; --olive:#788c5d; --soft-orange:#f6e7df;
+  --soft-blue:#e6eef6; --soft-olive:#e9efe4;
+  --font-head:'Poppins','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;
+  --font-body:'Lora','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.78;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--font-head);line-height:1.35;margin:0 0 12px;letter-spacing:-.01em}
+a{color:var(--terracotta);text-decoration:none}
+a:hover{text-decoration:underline}
+.hero{background:var(--ink);color:var(--paper);padding:64px 24px 56px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(217,119,87,.22),transparent 68%)}
+.hero-in{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+.eyebrow{font-family:var(--font-head);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#d9c8bc;margin-bottom:16px}
+.hero h1{font-size:clamp(28px,4vw,44px);font-weight:700;margin-bottom:14px}
+.hero p.hero-sub{color:#c9c7bf;max-width:720px;margin:0 0 28px;font-size:15px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.fact{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:16px 18px}
+.fact b{display:block;font-family:var(--font-head);font-size:13px;color:#d9c8bc;margin-bottom:4px}
+.fact span{font-size:15px;color:#fff}
+.hero-actions{margin-top:24px;display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:999px;font-family:var(--font-head);font-size:13px;cursor:pointer;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff}
+.btn:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.btn.primary{background:var(--terracotta);border-color:var(--terracotta);color:#fff}
+.nav{position:sticky;top:0;z-index:50;background:rgba(250,249,245,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1120px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none}
+.nav-in::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap;font-family:var(--font-head);font-size:13px;color:var(--muted);padding:14px 12px;border-bottom:2px solid transparent}
+.nav a.active{color:var(--ink);border-bottom-color:var(--terracotta);font-weight:600}
+main{max-width:1120px;margin:0 auto;padding:24px 24px 80px}
+section{margin-top:40px;scroll-margin-top:68px}
+.sec-title{font-size:24px;font-weight:700;padding-bottom:10px;border-bottom:2px solid var(--line);margin-bottom:20px}
+h3{font-size:19px;margin-top:28px}
+h4{font-size:16px;margin-top:22px}
+blockquote{margin:16px 0;padding:12px 18px;background:#fff;border-left:3px solid var(--terracotta);border-radius:0 8px 8px 0;color:#3d3c38;font-size:14px}
+blockquote:first-of-type{background:var(--soft-orange);border-left-color:var(--terracotta)}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface);margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{font-family:var(--font-head);text-align:left;font-weight:600;background:#f2f0e9;color:var(--ink);padding:11px 14px;border-bottom:1px solid var(--line-strong);white-space:nowrap}
+td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fbfaf6}
+.tel{font-family:var(--font-head);font-size:12.5px;white-space:nowrap;color:var(--blue);border-bottom:1px dotted var(--blue)}
+.tel:hover{color:var(--terracotta);border-bottom-color:var(--terracotta)}
+ul,ol{padding-left:22px}
+li{margin:6px 0}
+hr{border:none;border-top:1px solid var(--line);margin:36px 0}
+.day-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.day-tab{font-family:var(--font-head);font-size:13px;padding:9px 18px;border-radius:999px;border:1px solid var(--line-strong);background:#fff;color:var(--muted);cursor:pointer}
+.day-tab.active{color:#fff;border-color:var(--ink);background:var(--ink)}
+.day-tab[data-day="Day 1"].active{background:var(--terracotta);border-color:var(--terracotta)}
+.day-tab[data-day="Day 2"].active{background:var(--blue);border-color:var(--blue)}
+.day-tab[data-day="Day 3"].active{background:var(--olive);border-color:var(--olive)}
+.day-panel{display:none}
+.day-panel.active{display:block}
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:14px 16px;background:#fff;border:1px solid var(--line);border-radius:12px;margin:16px 0}
+.filter-bar input{flex:1;min-width:200px;padding:9px 12px;border:1px solid var(--line-strong);border-radius:8px;font-family:var(--font-body);font-size:14px;background:var(--paper)}
+.filter-bar select,.filter-bar label{font-family:var(--font-head);font-size:13px;padding:8px 12px;border:1px solid var(--line-strong);border-radius:8px;background:#fff;color:var(--ink)}
+.filter-bar label{cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.result-count{font-family:var(--font-head);font-size:12px;color:var(--muted);margin-left:auto}
+.hidden-row{display:none}
+footer{max-width:1120px;margin:0 auto;padding:24px 24px 56px;color:var(--muted);font-size:12px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:640px){
+  .hero{padding:44px 18px 40px}
+  main{padding:16px 16px 60px}
+  .nav-in{padding:0 12px}
+  .sec-title{font-size:20px}
+  th,td{padding:8px 10px;font-size:12.5px}
+}
+@media print{
+  body{background:#fff;font-size:11pt;line-height:1.5}
+  .hero{background:#fff;color:#000;padding:0 0 16px;border-bottom:2px solid #000}
+  .hero::after,.nav,.hero-actions,.day-tabs,.filter-bar{display:none!important}
+  .hero h1,.hero p.hero-sub,.fact span{color:#000}
+  .fact{background:#fff;border:1px solid #ccc}
+  .fact b{color:#555}
+  .day-panel{display:block!important;page-break-inside:avoid}
+  section{margin-top:18px;scroll-margin-top:0}
+  .table-wrap{overflow:visible;border:none}
+  th,td{padding:5px 7px;font-size:9pt}
+  .hidden-row{display:table-row!important}
+  tr,h3,blockquote{page-break-inside:avoid}
+  .tel{color:#000;border:none}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div class="eyebrow">NANJING · NEW YEAR ROAD TRIP · 2027</div>
+    <h1>南京元旦三日自驾行程单</h1>
+    <p class="hero-sub">2027 年 1 月 1 日–3 日 · 一家三口 · 城北北上线 / 玄武花园城 / 秦淮灯会 / 长江路红庙 citywalk / 熙南里 / 灵谷山林。含必吃榜与必比登全名单、元旦活动及备选 Citywalk 路线库。</p>
+    <div class="facts">
+      <div class="fact"><b>同行</b><span>一家三口 · 6 岁不午睡</span></div>
+      <div class="fact"><b>住宿</b><span>钟山国际高尔夫酒店</span></div>
+      <div class="fact"><b>交通</b><span>上海自驾 · Day2 打车</span></div>
+      <div class="fact"><b>预算</b><span>约 ¥2,065–2,905（不含住宿）</span></div>
+    </div>
+    <div class="hero-actions">
+      <button class="btn primary" onclick="window.print()">打印 / 存 PDF</button>
+      <a class="btn" href="#sec-2">看三日时间轴 ↓</a>
+      <a class="btn" href="#sec-19">备选 Citywalk 路线库</a>
+    </div>
+  </div>
+</header>
+<nav class="nav"><div class="nav-in"><a href="#sec-2" data-nav="sec-2">一、三日时间轴</a><a href="#sec-6" data-nav="sec-6">二、已排入的元旦活动速查</a><a href="#sec-7" data-nav="sec-7">三、预约与预订清单</a><a href="#sec-8" data-nav="sec-8">四、预算（三人，不含住宿）</a><a href="#sec-9" data-nav="sec-9">五、装备与风险提示</a><a href="#sec-10" data-nav="sec-10">六、附录 A</a><a href="#sec-15" data-nav="sec-15">七、附录 B</a><a href="#sec-16" data-nav="sec-16">八、附录 C</a><a href="#sec-19" data-nav="sec-19">九、附录 D</a></div></nav>
+<main>
+<h1 id="sec-1">南京元旦三日自驾行程单（2027/1/1–1/3）</h1>
+<blockquote>
+<p><strong>出行</strong>：一家三口（6 岁孩子，不午睡、体力好、能吃不怕累）
+<strong>住宿</strong>：南京苏宁钟山国际高尔夫酒店（索菲特）· 玄武区环陵路 9 号 · 紫金山脚下
+<strong>交通</strong>：上海自驾往返，全程约 293km/单程；元旦假期<strong>高速不免费</strong>
+<strong>节奏</strong>：每天 1–2 个核心活动，全天连续游玩不午睡，吃好晚饭回酒店，20:30 前到店
+<strong>已锁定</strong>：Day1 城北北上线（下午）+ 玄武招商花园城游园会 + 第41届秦淮灯会｜Day2 长江路→红庙 citywalk + 熙南里｜Day3 酒店设施 + 灵谷东线山林
+<strong>交通调整</strong>：Day2 全天车停酒店，市内打车/地铁串联；红庙巷窄、机动车限时通行，切勿自驾进入</p>
+</blockquote>
+<hr />
+<h2 class="sec-title" id="sec-2">一、三日时间轴</h2>
+<h3 id="sec-3">Day 1 · 1/1（周五）｜城北北上线 + 花园城游园会 + 秦淮灯会</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>时间</th>
+  <th>安排</th>
+  <th>关键信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>09:00</td>
+  <td>上海出发</td>
+  <td>沪宁高速元旦出城高峰，预留服务区休息，实际约 4–4.5h</td>
+</tr>
+<tr>
+  <td>13:30</td>
+  <td>抵达酒店、办理入住</td>
+  <td>酒店简餐或路上简餐，放行李后即出门</td>
+</tr>
+<tr>
+  <td>14:00–15:50</td>
+  <td><strong>城北北上线（下午）— 玄武湖梁洲（黄册库）→ 菱洲 → 樱洲 → 鸡鸣寺 → 武庙闸 → 神策门</strong> + 前往玄武招商花园城</td>
+  <td>黄册库遗址展馆与武庙闸展馆均 9:00–16:30、<strong>16:30 闭馆，下午先去</strong>（免费；黄册库讲解 10:45/15:15、镇馆之宝「后湖界石」）；玄武湖免门票、五洲 11 月–次年 3 月 6:00–21:00；鸡鸣寺约 7:30–17:00、¥10 含三炷香；神策门公园免费，神策门–太平门段城墙 ¥30（8:30–17:00）。大壮观路 69 号，约 8km / 20–25min</td>
+</tr>
+<tr>
+  <td>16:15–17:45</td>
+  <td><strong>玄武招商花园城「入梦两京 赴新岁」游园会</strong> 🎎</td>
+  <td>12:00–21:00，<strong>全场免费</strong>。明制汉服 NPC 对暗号领「大明宝钞」换非遗市集/古风游戏、投壶蹴鞠捶丸、香囊/编绳/漆扇 DIY、免费古风妆造、「2027 上上签」刮刮卡 100% 中奖；<strong>17:15 起在商场内用南京小吃/简餐解决晚餐</strong>（原 Day1 南京大排档改列 Day3 午餐备选）</td>
+</tr>
+<tr>
+  <td>17:45–18:20</td>
+  <td>前往<strong>白鹭洲公园</strong></td>
+  <td>约 12km / 25–30min；停白鹭洲/夫子庙停车场</td>
+</tr>
+<tr>
+  <td>18:30–20:00</td>
+  <td><strong>第41届秦淮灯会 · 白鹭洲主会场夜场</strong> 🏮</td>
+  <td>主题「一灯入明」，复原《上元灯彩图》，近 80 组灯、上万盏花灯。17:00 亮灯、22:00 停止检票。成人 ¥88、优待 ¥53、<strong>3 人家庭票（2大1小）¥199</strong>、属羊 ¥48</td>
+</tr>
+<tr>
+  <td>20:00–20:30</td>
+  <td>回酒店</td>
+  <td>白鹭洲→酒店约 15km / 25–30min</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>Day1 节奏提示</strong>：下午为城北北上线 → 玄武招商花园城 → 白鹭洲灯会连续三段，黄册库与武庙闸 16:30 闭馆是硬约束，14:00 出门不能晚；若路上堵车，优先保住黄册库与灯会，玄武花园城可缩短到 45 分钟或挪 Day3 上午（不影响主线活动）。</p>
+</blockquote>
+<hr />
+<h3 id="sec-4">Day 2 · 1/2（周六）｜长江路拍照 + 红庙小吃 + 熙南里（车停酒店、打车出行）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>时间</th>
+  <th>安排</th>
+  <th>关键信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>08:30</td>
+  <td><strong>车停酒店，打车出发</strong></td>
+  <td>酒店→总统府约 11km / 25–30min；备选地铁 2 号线至大行宫站。全天不进主城找车位</td>
+</tr>
+<tr>
+  <td>09:00–09:40</td>
+  <td><strong>总统府门楼（长江路 292 号）</strong> 📷</td>
+  <td>拍民国门楼打卡即可；如需入内，淡季（10/15–2 月底）08:30–17:00、16:00 停入，周一闭馆（法定节假日除外），收费另计</td>
+</tr>
+<tr>
+  <td>09:40–10:30</td>
+  <td><strong>江苏省美术陈列馆 + 南京人民大会堂 + 梧桐大道</strong> 📷</td>
+  <td>陈列馆（长江路 266 号，原国立美术陈列馆）免费、<strong>已取消个人预约，凭身份证/社保卡刷卡入馆</strong>，9:00–17:00、16:30 停入，复古建筑出片；旁边南京人民大会堂（长江路 264 号，民国国民大会堂旧址）与国府路旧址，梧桐大道随手拍有氛围感。<strong>大会堂常态能否自由入内信源不一，按仅外观拍照处理</strong></td>
+</tr>
+<tr>
+  <td>10:30–11:00</td>
+  <td>步行西行至<strong>红庙</strong></td>
+  <td>实测总统府→红庙约 <strong>1.0–1.3km、步行 15–20 分钟</strong>（非资料所称 1800m），经网巾市/观音阁方向，顺路不折返</td>
+</tr>
+<tr>
+  <td>11:00–12:45</td>
+  <td><strong>红庙老街吃小吃</strong> 🍜</td>
+  <td>「外地人逛科巷，老南京人直奔红庙」：烧饼、皮肚面、粉丝汤包、糖藕、盐水鸭、烤鸭，咸甜口都有，物美价廉；附录 A 中的**卓粤拉肠（红庙店）**也在红庙街 4 号。导航直接导「红庙」，<strong>别开车</strong>（巷窄、机动车限时通行；地铁 1 号线珠江路站 4 号口步行约 8 分 / 3 号线浮桥站可达）。口味因人而异，建议多试几家对比</td>
+</tr>
+<tr>
+  <td>12:45–14:30</td>
+  <td>打车回酒店休整 / 孩子放风</td>
+  <td>留白不赶；若想加走，可选<strong>毗卢寺（汉府街 4 号，¥20）→ 梅园新村纪念馆（免费，9:00–17:30，周一闭馆、有分时预约）→ 网巾市</strong>，注意胜利咖啡厅在新街口中山路 75 号、距网巾市 1.5–2km 需折返，非顺路不纳入主线</td>
+</tr>
+<tr>
+  <td>14:30–15:30</td>
+  <td>打车前往<strong>熙南里</strong></td>
+  <td>中山南路 400 号，街区「新年你最红」打卡、甘熙宅第、非遗传习馆、赫本特展可顺看；停熙南里地下停车场（如自驾）</td>
+</tr>
+<tr>
+  <td>17:30–18:00</td>
+  <td>晚餐：<strong>红厨巷·淮扬菜（熙南里店）</strong></td>
+  <td>必吃榜 ¥104/人，金牌元宝虾、清炖盐池滩羊肉；备选同街区 <strong>瓶子菜馆</strong>（¥107/人）</td>
+</tr>
+<tr>
+  <td>18:00–20:30</td>
+  <td><strong>熙南里元旦流动剧场 + 新年歌会</strong> 🎭</td>
+  <td>1/2 18:00–20:30《南都梦华》演绎表演、17:30–20:30 胡小石新年主题歌会（大板巷口）；<strong>遇雨暂停，出门前看天气</strong></td>
+</tr>
+<tr>
+  <td>20:30</td>
+  <td>打车回酒店</td>
+  <td>约 15km / 25min</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>动线说明</strong>：Day2 改为「车停酒店 + 打车/地铁」串联，红庙不自驾；上午长江路文博拍照 → 红庙小吃 → 回酒店休整 → 傍晚熙南里文化+商业+演出，全天 2 个核心活动、不超量。</p>
+</blockquote>
+<hr />
+<h3 id="sec-5">Day 3 · 1/3（周日）｜酒店设施 + 灵谷东线山林 → 15:00 返程</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>时间</th>
+  <th>安排</th>
+  <th>关键信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>08:30–10:00</td>
+  <td><strong>酒店设施</strong> 🏊</td>
+  <td>玻璃穹顶恒温泳池、儿童乐园，把这间五星级酒店住出价值</td>
+</tr>
+<tr>
+  <td>10:00–11:30</td>
+  <td><strong>C 东线山林线：灵谷景区</strong>（离酒店 2.2km）</td>
+  <td>明代<strong>无梁殿</strong>（全国最大，无一根梁柱）、灵谷塔登高、灵谷寺素面 ¥25；7:00–18:00，门票 ¥35（儿童按身高优免）。想更松弛可改<strong>钟山体育公园（网红树）+ 紫霞湖</strong>散步，均免费。<strong>也可换成玄武招商花园城游园会</strong>（若 Day1 未逛成）</td>
+</tr>
+<tr>
+  <td>11:45</td>
+  <td>回酒店退房</td>
+  <td></td>
+</tr>
+<tr>
+  <td>12:00–13:30</td>
+  <td>午餐</td>
+  <td>推荐 <strong>南京大排档（中山陵紫金坊店）</strong>（必吃榜 ¥71/人，美龄粥、盐水鸭、烤鸭包，补回 Day1 让出的南京特色晚餐）；或酒店餐厅 / 明孝陵、苜蓿园一带简餐</td>
+</tr>
+<tr>
+  <td>13:30–15:00</td>
+  <td>休整、给孩子放风、装车</td>
+  <td>不走远，留出返程缓冲</td>
+</tr>
+<tr>
+  <td>15:00</td>
+  <td><strong>返程上海</strong></td>
+  <td>约 19:00–19:30 到家，不赶夜路</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 class="sec-title" id="sec-6">二、已排入的元旦活动速查</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>活动</th>
+  <th>到场时间</th>
+  <th>必做动作</th>
+  <th>花费</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>玄武花园城游园会</strong></td>
+  <td>1/1 16:15</td>
+  <td>找明制 NPC 对暗号领「大明宝钞」→ 换非遗市集/投壶蹴鞠 → 刮「2027 上上签」；17:15 商场内晚餐</td>
+  <td>免费（餐饮另计）</td>
+</tr>
+<tr>
+  <td><strong>第41届秦淮灯会·白鹭洲</strong></td>
+  <td>1/1 18:30</td>
+  <td>夜场 17:00 亮灯，主灯组 + 「一灯入明」明代上元灯景；提前线上买 3 人家庭票 ¥199</td>
+  <td>¥199</td>
+</tr>
+<tr>
+  <td><strong>熙南里跨年元旦盛宴</strong></td>
+  <td>1/2 18:00</td>
+  <td>18:00《南都梦华》流动剧场 + 17:30 大板巷歌会；穿红色元素打卡「新年你最红」；逛甘熙宅第/非遗传习馆</td>
+  <td>街区免费（演出另计）</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>另有「来斯南京·跨年欢乐季」跨年消费地图小程序，可查 130+ 活动日历与满减；1/1 起环玄武湖「票证引宁·惠享环湖」5.0 上线，凭票享百项权益。</p>
+</blockquote>
+<hr />
+<h2 class="sec-title" id="sec-7">三、预约与预订清单</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>项目</th>
+  <th>是否需预约</th>
+  <th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>黄册库 / 武庙闸展馆</td>
+  <td>免费免预约</td>
+  <td>9:00–16:30、<strong>16:30 闭馆</strong>，下午先去；每月最后一周周二闭馆，黄册库讲解 10:45/15:15</td>
+</tr>
+<tr>
+  <td>鸡鸣寺</td>
+  <td>现场或当天分时段预约</td>
+  <td>约 7:30–17:00（16:45 停入），¥10 含三炷香、特殊日期 ¥15</td>
+</tr>
+<tr>
+  <td>神策门城墙</td>
+  <td>现场购票</td>
+  <td>神策门公园免费；神策门–太平门段城墙 ¥30（8:30–17:00、17:00 停售）</td>
+</tr>
+<tr>
+  <td>玄武花园城游园会</td>
+  <td>免费免预约</td>
+  <td>1/1 12:00–21:00 直接进场，NPC 暗号现场问即可</td>
+</tr>
+<tr>
+  <td>白鹭洲秦淮灯会</td>
+  <td>建议提前线上购票</td>
+  <td>3 人家庭票 ¥199（成人 ¥88 / 优待 ¥53 / 属羊 ¥48），22:00 停止检票</td>
+</tr>
+<tr>
+  <td>江苏省美术陈列馆（长江路 266 号）</td>
+  <td><strong>无需预约</strong></td>
+  <td>2024/8/12 起取消个人预约，凭身份证/社保卡刷卡入馆；9:00–17:00、16:30 停入，周一闭馆（法定节假日除外）</td>
+</tr>
+<tr>
+  <td>总统府（可选入内）</td>
+  <td>入内需购票</td>
+  <td>门楼外观拍照免费；入内淡季 08:30–17:00、16:00 停入，周一闭馆（法定节假日除外）</td>
+</tr>
+<tr>
+  <td>南京人民大会堂</td>
+  <td>按仅外观处理</td>
+  <td>常态能否自由入内信源冲突，不安排进馆环节，拍外观与梧桐大道即可</td>
+</tr>
+<tr>
+  <td>红庙</td>
+  <td>无需预约</td>
+  <td>导航「红庙」，<strong>别开车</strong>；地铁 1 号线珠江路站 4 号口 / 3 号线浮桥站可达</td>
+</tr>
+<tr>
+  <td>熙南里演出</td>
+  <td>免费免预约</td>
+  <td>遇雨暂停，出发前看公告；甘熙宅第/非遗传习馆另核开放时间</td>
+</tr>
+<tr>
+  <td>红厨巷·淮扬菜（熙南里店）</td>
+  <td><strong>建议订位</strong></td>
+  <td>15240224416；元旦热门店排队 1h+，带 6 岁孩子务必提前电话订位</td>
+</tr>
+<tr>
+  <td>南京大牌档（紫金坊店）</td>
+  <td>建议取号/订位</td>
+  <td>025-52335777，Day3 午餐可选，连锁店可提前线上排号</td>
+</tr>
+<tr>
+  <td>酒店泳池/儿童乐园</td>
+  <td>住店客使用</td>
+  <td>入住时确认元旦开放时段与儿童入场规则</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 class="sec-title" id="sec-8">四、预算（三人，不含住宿）</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>项目</th>
+  <th>金额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>往返油费 + 高速过路费</td>
+  <td>¥620–670（过路费约 ¥136×2 + 油费 ¥350–400）</td>
+</tr>
+<tr>
+  <td>市内停车（3 天，Day2 车停酒店）</td>
+  <td>¥80–120</td>
+</tr>
+<tr>
+  <td>城北北上线（黄册库/武庙闸免费，鸡鸣寺、神策门城墙）</td>
+  <td>¥30–120（鸡鸣寺 ¥10/人、神策门城墙 ¥30/人，其余免费；儿童按身高优免）</td>
+</tr>
+<tr>
+  <td>玄武花园城游园会</td>
+  <td>¥0（餐饮另计）</td>
+</tr>
+<tr>
+  <td>Day1 晚餐（花园城南京小吃/简餐）</td>
+  <td>¥150–200</td>
+</tr>
+<tr>
+  <td>白鹭洲灯会（3 人家庭票）</td>
+  <td>¥199</td>
+</tr>
+<tr>
+  <td>长江路 citywalk（陈列馆免费、大会堂外观；总统府可选入内）</td>
+  <td>¥0–80</td>
+</tr>
+<tr>
+  <td>Day2 午餐（红庙小吃）</td>
+  <td>¥80–120</td>
+</tr>
+<tr>
+  <td>Day2 市内打车（酒店↔总统府/红庙/熙南里）</td>
+  <td>¥150–220</td>
+</tr>
+<tr>
+  <td>Day2 晚餐（红厨巷）</td>
+  <td>¥310</td>
+</tr>
+<tr>
+  <td>灵谷景区 + 素面</td>
+  <td>¥145–165</td>
+</tr>
+<tr>
+  <td>饮品、零食、伴手礼</td>
+  <td>¥300–500</td>
+</tr>
+<tr>
+  <td><strong>合计</strong></td>
+  <td><strong>约 ¥2,065–2,905</strong>（不含 Day3 可选南京大排档午餐约 ¥215）</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 class="sec-title" id="sec-9">五、装备与风险提示</h2>
+<ul>
+<li><strong>天气</strong>：南京 1 月初约 0–9°C，多云为主，湿冷。全员羽绒服 + 帽子围巾手套，孩子备暖宝宝；灯会与城北北上线在户外，防风尤其重要。</li>
+<li><strong>Day1 闭馆硬约束</strong>：黄册库与武庙闸展馆均 16:30 闭馆，14:00 出门不能晚；若堵车优先保住黄册库与灯会，玄武花园城可缩短到 45 分钟或挪 Day3 上午。</li>
+<li><strong>人流风险</strong>：元旦白鹭洲灯会 18:00–21:00 与熙南里 18:00 演出为高峰 → 提前线上购票、提前订晚餐位、停车留 15 分钟缓冲。</li>
+<li><strong>停车与交通</strong>：Day2 全天车停酒店，市内打车/地铁；红庙巷窄、机动车限时通行，<strong>切勿自驾进红庙</strong>，导航「红庙」后按地铁 1 号线珠江路站或 3 号线浮桥站步行进入；Day1 城北段建议打车或停玄武湖/鸡鸣寺周边停车场，白鹭洲停夫子庙/白鹭洲停车场。</li>
+<li><strong>周一闭馆提醒</strong>：总统府、江苏省美术陈列馆、梅园新村等周一闭馆（法定节假日除外）；1/1–1/3 为周五至周日，不撞周一，但陈列馆 16:30 停入、总统府 16:00 停入，不能排在下午太晚。</li>
+<li><strong>红庙口味</strong>：网友评价分化（有人说「真没好吃的」），建议多试几家对比，别把期望押在单店。</li>
+<li><strong>备选路线提醒</strong>：黄册库与武庙闸展馆均 9:00–16:30、16:30 闭馆，下午先去；鸡鸣寺约 7:30–17:00（¥10），神策门–太平门段城墙 ¥30（8:30–17:00）；明故宫是否强制预约以官方当日公告为准。详见附录 D。</li>
+<li><strong>活动变动</strong>：街区演出遇雨暂停，以「南京本地宝」「秦淮发布」及各场馆官方公告为准。</li>
+</ul>
+<hr />
+<h2 class="sec-title" id="sec-10">六、附录 A｜2026 大众点评「南京必吃榜」汇总（65 家）</h2>
+<blockquote>
+<p>2026 年 6 月 24 日正式发布，南京 65 家上榜（秦淮 28、鼓楼 13、玄武 12、江宁 4，建邺/雨花台/栖霞/高淳各 2）。地址与电话核自大众点评门店页、腾讯地图及公开商户信息；部分老店有多分店或号码变更，出行前建议电话复核。「—」表示暂无权威公开推荐菜，以大众点评门店页为准。★ = 同时登上必吃榜与必比登的「双榜认证」餐厅（共 5 家）。</p>
+</blockquote>
+<h3 id="sec-11">秦淮区（28 家）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>餐厅名称</th>
+  <th>菜系</th>
+  <th>推荐菜品</th>
+  <th>人均价格</th>
+  <th>地址</th>
+  <th>联系电话</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>小潘记鸭血粉丝汤 ★</td>
+  <td>鸭血粉丝汤</td>
+  <td>全套鸭血粉丝汤、鸭舌、锅巴</td>
+  <td>¥35</td>
+  <td>秦淮区中山东路198号龙台国际大厦1楼</td>
+  <td><a class="tel" href="tel:18112936358">18112936358</a></td>
+</tr>
+<tr>
+  <td>李记清真馆（打钉巷店）★</td>
+  <td>清真小吃</td>
+  <td>牛肉锅贴、牛肉馄饨、牛肉烧卖</td>
+  <td>¥28</td>
+  <td>秦淮区朝天宫街道评事街打钉巷1号</td>
+  <td><a class="tel" href="tel:025-52257736">025-52257736</a></td>
+</tr>
+<tr>
+  <td>章云板鸭（总店）</td>
+  <td>南京鸭卤</td>
+  <td>盐水鸭、烤鸭、酱鸭</td>
+  <td>¥36</td>
+  <td>秦淮区朝天宫街道升州路228号</td>
+  <td><a class="tel" href="tel:15094319820">15094319820</a> / <a class="tel" href="tel:19551974195">19551974195</a></td>
+</tr>
+<tr>
+  <td>汪家馄饨（集庆路店）</td>
+  <td>馄饨</td>
+  <td>鲜肉小馄饨、辣油馄饨</td>
+  <td>¥14</td>
+  <td>秦淮区双塘街道集庆路124号（泽天大酒店对面）</td>
+  <td><a class="tel" href="tel:13912991127">13912991127</a></td>
+</tr>
+<tr>
+  <td>红厨巷·淮扬菜（熙南里店）</td>
+  <td>淮扬菜</td>
+  <td>金牌元宝虾、清炖盐池滩羊肉</td>
+  <td>¥104–105</td>
+  <td>秦淮区双塘街道弓箭坊55号-5号（三山街地铁站2号口168米）</td>
+  <td><a class="tel" href="tel:15240224416">15240224416</a></td>
+</tr>
+<tr>
+  <td>小厨娘淮扬菜（金城大厦店）</td>
+  <td>淮扬菜</td>
+  <td>黑猪肉多汁小笼包、手打年糕鱼圆</td>
+  <td>¥89</td>
+  <td>秦淮区龙蟠中路216号金城大厦B座4楼</td>
+  <td><a class="tel" href="tel:025-52118107">025-52118107</a> / <a class="tel" href="tel:4008519797">4008519797</a></td>
+</tr>
+<tr>
+  <td>寻魏金陵十二菜（老门东店）</td>
+  <td>金陵菜</td>
+  <td>—</td>
+  <td>¥117</td>
+  <td>秦淮区夫子庙老门东五板桥27号</td>
+  <td><a class="tel" href="tel:025-86627337">025-86627337</a></td>
+</tr>
+<tr>
+  <td>调鼎居手工淮扬菜</td>
+  <td>淮扬菜</td>
+  <td>—</td>
+  <td>¥102</td>
+  <td>秦淮区朝天宫街道石鼓路218号（金丝利喜来登酒店旁）</td>
+  <td><a class="tel" href="tel:025-87760085">025-87760085</a> / <a class="tel" href="tel:18013982927">18013982927</a></td>
+</tr>
+<tr>
+  <td>瓶子菜馆（熙南里店）</td>
+  <td>家常菜</td>
+  <td>—</td>
+  <td>¥107</td>
+  <td>秦淮区中山南路400号熙南里10号</td>
+  <td><a class="tel" href="tel:17384487176">17384487176</a> / <a class="tel" href="tel:025-66067999">025-66067999</a></td>
+</tr>
+<tr>
+  <td>多哩小馆（大行宫店）</td>
+  <td>家常菜</td>
+  <td>茶香鸡、玉米烙</td>
+  <td>¥70</td>
+  <td>秦淮区中山东路300号长发中心D幢1楼（科巷菜场北门斜对面）</td>
+  <td><a class="tel" href="tel:025-84401477">025-84401477</a></td>
+</tr>
+<tr>
+  <td>逆鳞（来凤街店）★</td>
+  <td>日本料理</td>
+  <td>烧肉丼、厚切牛舌、寿喜烧</td>
+  <td>¥141</td>
+  <td>秦淮区来凤街菱角市66号国创园43栋</td>
+  <td><a class="tel" href="tel:025-86617765">025-86617765</a></td>
+</tr>
+<tr>
+  <td>牛楽城</td>
+  <td>融合烤肉</td>
+  <td>超大罐腌上等横膈膜</td>
+  <td>¥151</td>
+  <td>秦淮区中山南路400号熙南里9号（王品牛排旁）</td>
+  <td><a class="tel" href="tel:18168406817">18168406817</a></td>
+</tr>
+<tr>
+  <td>泥炉烧肉师（新街口金銮巷店）</td>
+  <td>炭火烤肉</td>
+  <td>—</td>
+  <td>¥123</td>
+  <td>秦淮区新街口金銮巷2号（第五中学对面）</td>
+  <td><a class="tel" href="tel:025-85549926">025-85549926</a></td>
+</tr>
+<tr>
+  <td>宝记烧烤（新街口店）</td>
+  <td>烧烤</td>
+  <td>—</td>
+  <td>¥75</td>
+  <td>秦淮区石鼓路42号建华大厦1层02号</td>
+  <td><a class="tel" href="tel:18913803117">18913803117</a></td>
+</tr>
+<tr>
+  <td>水之惠鲜鱼料理（王府大街店）</td>
+  <td>日式鲜鱼</td>
+  <td>—</td>
+  <td>¥193</td>
+  <td>鼓楼区汉中路辅路金轮新天地（王府大街一带）</td>
+  <td><a class="tel" href="tel:18913937517">18913937517</a></td>
+</tr>
+<tr>
+  <td>广东阿生鱼捞（新街口店）</td>
+  <td>粤菜/鱼捞</td>
+  <td>—</td>
+  <td>¥101</td>
+  <td>秦淮区金銮巷2号（新街口地铁站14号口步行420米）</td>
+  <td><a class="tel" href="tel:18061767090">18061767090</a></td>
+</tr>
+<tr>
+  <td>荣记潮汕牛肉火锅（中华路店）</td>
+  <td>潮汕火锅</td>
+  <td>—</td>
+  <td>¥84</td>
+  <td>秦淮区中华路1-39号二楼</td>
+  <td><a class="tel" href="tel:13813962118">13813962118</a></td>
+</tr>
+<tr>
+  <td>眷江南之小蓝鲸（王府大街店）</td>
+  <td>江南菜</td>
+  <td>—</td>
+  <td>¥79</td>
+  <td>秦淮区王府大街32号（新街口地铁站21号口步行450米）</td>
+  <td><a class="tel" href="tel:025-84207093">025-84207093</a> / <a class="tel" href="tel:13382777871">13382777871</a></td>
+</tr>
+<tr>
+  <td>奇食大不同菜馆（仙鹤街店）</td>
+  <td>地方菜</td>
+  <td>—</td>
+  <td>¥97</td>
+  <td>秦淮区双塘街道仙鹤街2-7号</td>
+  <td><a class="tel" href="tel:15295565077">15295565077</a></td>
+</tr>
+<tr>
+  <td>楠波炭炉鸡煲馆（仙鹤街店）</td>
+  <td>鸡煲</td>
+  <td>—</td>
+  <td>¥119</td>
+  <td>秦淮区双塘街道仙鹤街2-5号</td>
+  <td><a class="tel" href="tel:15365153768">15365153768</a> / <a class="tel" href="tel:13951927636">13951927636</a></td>
+</tr>
+<tr>
+  <td>泓润湘菜馆（夫子庙店）</td>
+  <td>湘菜</td>
+  <td>—</td>
+  <td>¥78</td>
+  <td>秦淮区许家巷39号（寒舍精品酒店旁）</td>
+  <td><a class="tel" href="tel:15077835364">15077835364</a></td>
+</tr>
+<tr>
+  <td>味波小馆（长白街店）</td>
+  <td>家常菜</td>
+  <td>—</td>
+  <td>¥93</td>
+  <td>秦淮区长白街508号</td>
+  <td><a class="tel" href="tel:025-66066669">025-66066669</a> / <a class="tel" href="tel:13382030808">13382030808</a></td>
+</tr>
+<tr>
+  <td>金哥私房菜馆（张府园总店）</td>
+  <td>私房菜</td>
+  <td>—</td>
+  <td>¥103</td>
+  <td>秦淮区绒庄街绒庄新村小区</td>
+  <td><a class="tel" href="tel:025-52267797">025-52267797</a> / <a class="tel" href="tel:025-86628999">025-86628999</a></td>
+</tr>
+<tr>
+  <td>地中海餐吧（远洋国际店）</td>
+  <td>地中海菜</td>
+  <td>—</td>
+  <td>¥134</td>
+  <td>远洋国际168-24（光阳大舞台正对面一楼蓝色门面）</td>
+  <td><a class="tel" href="tel:18094244497">18094244497</a></td>
+</tr>
+<tr>
+  <td>金手鼓新疆菜</td>
+  <td>新疆菜</td>
+  <td>—</td>
+  <td>¥89</td>
+  <td>秦淮区中山东路300号长发中心CFC生活广场负一层</td>
+  <td><a class="tel" href="tel:025-84523338">025-84523338</a></td>
+</tr>
+<tr>
+  <td>好榕意面馆（秦虹路店）</td>
+  <td>面馆</td>
+  <td>—</td>
+  <td>¥24</td>
+  <td>秦淮区秦虹街道秦虹路100号</td>
+  <td><a class="tel" href="tel:15062251955">15062251955</a> / <a class="tel" href="tel:15838355066">15838355066</a></td>
+</tr>
+<tr>
+  <td>雪花龙吊龙牛肉面（五福街总店）</td>
+  <td>牛肉面</td>
+  <td>—</td>
+  <td>¥35</td>
+  <td>秦淮区双塘街道五福街50号</td>
+  <td><a class="tel" href="tel:13601409888">13601409888</a></td>
+</tr>
+<tr>
+  <td>鹏华石磨肠粉（许家巷店）</td>
+  <td>广式小吃</td>
+  <td>石磨肠粉</td>
+  <td>¥33</td>
+  <td>秦淮区许家巷2-2号</td>
+  <td><a class="tel" href="tel:18206214244">18206214244</a> / <a class="tel" href="tel:13770790529">13770790529</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="sec-12">鼓楼区（13 家）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>餐厅名称</th>
+  <th>菜系</th>
+  <th>推荐菜品</th>
+  <th>人均价格</th>
+  <th>地址</th>
+  <th>联系电话</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>胡劲松汤包</td>
+  <td>汤包/小吃</td>
+  <td>鲜肉汤包、鸭血粉丝汤</td>
+  <td>¥19</td>
+  <td>鼓楼区湖南路街道渊声巷11号107室</td>
+  <td><a class="tel" href="tel:025-83248184">025-83248184</a> / <a class="tel" href="tel:15366051078">15366051078</a></td>
+</tr>
+<tr>
+  <td>鲜满堂米线</td>
+  <td>米线</td>
+  <td>招牌牛蛙米线、桂花红豆米酿</td>
+  <td>¥33</td>
+  <td>鼓楼区汉中路慈悲社1号</td>
+  <td><a class="tel" href="tel:025-85330017">025-85330017</a> / <a class="tel" href="tel:13770839332">13770839332</a></td>
+</tr>
+<tr>
+  <td>雅酌园百姓菜馆</td>
+  <td>家常菜</td>
+  <td>狮子头、鱼头泡饼</td>
+  <td>¥70</td>
+  <td>鼓楼区鼓楼新村7号（宁海路鼓楼新村8号楼）</td>
+  <td><a class="tel" href="tel:025-84487786">025-84487786</a></td>
+</tr>
+<tr>
+  <td>私家厨房·巷子里的南京菜（厚载巷店）</td>
+  <td>南京菜</td>
+  <td>韭香嫩腰、荔浦砂锅芋头</td>
+  <td>¥80</td>
+  <td>鼓楼区厚载巷60号（近城市名人酒店）</td>
+  <td><a class="tel" href="tel:025-83367960">025-83367960</a></td>
+</tr>
+<tr>
+  <td>鱼满楼</td>
+  <td>鱼鲜/淮扬</td>
+  <td>砂锅鱼头、椒麻黑鱼、松鼠桂鱼</td>
+  <td>¥80</td>
+  <td>鼓楼区胜棋街7号（莫愁湖地铁站1号口步行290米）</td>
+  <td><a class="tel" href="tel:025-66031388">025-66031388</a> / <a class="tel" href="tel:15312998375">15312998375</a></td>
+</tr>
+<tr>
+  <td>清真·AL-JANNAT 佳纳特印度餐厅</td>
+  <td>印度菜</td>
+  <td>各色咖喱、羊肉米饭、烤饼</td>
+  <td>¥83</td>
+  <td>鼓楼区云南北路28号15号楼部分一层107</td>
+  <td><a class="tel" href="tel:025-52235776">025-52235776</a> / <a class="tel" href="tel:18120165776">18120165776</a></td>
+</tr>
+<tr>
+  <td>传湌家小馆</td>
+  <td>江南菜</td>
+  <td>江南一品花雕鸡、腌笃鲜</td>
+  <td>¥85</td>
+  <td>鼓楼区大锏银巷66-3号（金轮新天地西侧慈悲社巷内）</td>
+  <td><a class="tel" href="tel:025-85232217">025-85232217</a></td>
+</tr>
+<tr>
+  <td>里下河土菜馆</td>
+  <td>里下河土菜</td>
+  <td>红烧螺蛳、茼蒿腰花</td>
+  <td>¥94</td>
+  <td>鼓楼区虎踞路58号（清凉山公园南门对面）</td>
+  <td><a class="tel" href="tel:025-83467979">025-83467979</a></td>
+</tr>
+<tr>
+  <td>懒生活餐厅</td>
+  <td>川菜/自贡菜</td>
+  <td>高汤酸菜鱼、冬笋炒腊肉、懒人辣子鸡</td>
+  <td>¥106</td>
+  <td>鼓楼区华侨路慈悲社5-2号05幢101室</td>
+  <td><a class="tel" href="tel:025-86563466">025-86563466</a></td>
+</tr>
+<tr>
+  <td>生蚝园</td>
+  <td>海鲜/烧烤</td>
+  <td>生蚝、海鲜粥</td>
+  <td>¥108</td>
+  <td>鼓楼区湖南路街道西桥210-4号</td>
+  <td><a class="tel" href="tel:025-83710562">025-83710562</a> / <a class="tel" href="tel:15295561712">15295561712</a></td>
+</tr>
+<tr>
+  <td>陈记一牛火锅（星河广场店）</td>
+  <td>潮汕牛肉火锅</td>
+  <td>清汤牛肉、南乳鸡翅、普宁豆腐</td>
+  <td>¥113</td>
+  <td>鼓楼区幕府西路星河广场11栋1楼11-3号</td>
+  <td><a class="tel" href="tel:025-84877377">025-84877377</a></td>
+</tr>
+<tr>
+  <td>La Mia Casa 漫味意式小馆</td>
+  <td>意式西餐</td>
+  <td>—</td>
+  <td>¥122</td>
+  <td>鼓楼区上海路南秀村14-1号</td>
+  <td><a class="tel" href="tel:025-58578887">025-58578887</a> / <a class="tel" href="tel:025-52888857">025-52888857</a></td>
+</tr>
+<tr>
+  <td>BROWNSTONE 布朗石西班牙餐厅（紫峰店）</td>
+  <td>西班牙菜</td>
+  <td>招牌西班牙海鲜饭、西班牙油条蘸冰淇淋</td>
+  <td>¥150</td>
+  <td>鼓楼区中山北路6号紫峰大厦一楼（紫峰购物广场F1）</td>
+  <td><a class="tel" href="tel:025-85626798">025-85626798</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="sec-13">玄武区（12 家）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>餐厅名称</th>
+  <th>菜系</th>
+  <th>推荐菜品</th>
+  <th>人均价格</th>
+  <th>地址</th>
+  <th>联系电话</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>卓粤拉肠（红庙店）</td>
+  <td>广式肠粉</td>
+  <td>鲜虾肠粉、荔湾艇仔粥</td>
+  <td>¥23</td>
+  <td>玄武区新街口街道红庙街4号103</td>
+  <td><a class="tel" href="tel:13951655661">13951655661</a></td>
+</tr>
+<tr>
+  <td>刘长兴（鼓楼店）</td>
+  <td>南京老字号面点</td>
+  <td>—</td>
+  <td>¥30</td>
+  <td>玄武区丹凤街高楼门6号</td>
+  <td><a class="tel" href="tel:025-83616562">025-83616562</a> / <a class="tel" href="tel:18913805446">18913805446</a></td>
+</tr>
+<tr>
+  <td>三百碗宝应长鱼面（板仓街店）★</td>
+  <td>面馆</td>
+  <td>红烧长鱼干拌（送汤）、长鱼面</td>
+  <td>¥41</td>
+  <td>玄武区板仓街119-2号（钟麓花园东南门对面）</td>
+  <td><a class="tel" href="tel:18205160226">18205160226</a> / <a class="tel" href="tel:17712410226">17712410226</a></td>
+</tr>
+<tr>
+  <td>迟慢厨房土菜（后宰门店）★</td>
+  <td>江浙土菜</td>
+  <td>家烧生态深水黄鱼、黄鱼捞饭</td>
+  <td>¥134</td>
+  <td>玄武区北安门街后宰门西村95号南京科技金融园</td>
+  <td><a class="tel" href="tel:025-57578585">025-57578585</a></td>
+</tr>
+<tr>
+  <td>西来顺牛肉拉面食府（小卫街店）</td>
+  <td>清真面馆</td>
+  <td>干切牛肉拉面</td>
+  <td>¥31</td>
+  <td>玄武区小卫街16号楼2幢-3（南理工3号门对面）</td>
+  <td><a class="tel" href="tel:19951717779">19951717779</a> / <a class="tel" href="tel:15850533348">15850533348</a></td>
+</tr>
+<tr>
+  <td>老鼓楼汤包（太平门店）</td>
+  <td>汤包</td>
+  <td>鸡汤汤包</td>
+  <td>¥30</td>
+  <td>玄武区太平门街10号（太平门车站旁）</td>
+  <td><a class="tel" href="tel:025-84821217">025-84821217</a></td>
+</tr>
+<tr>
+  <td>南京大排档（中山陵紫金坊店）</td>
+  <td>南京菜</td>
+  <td>美龄粥、盐水鸭、烤鸭包</td>
+  <td>¥71</td>
+  <td>玄武区中山门大街9号紫金坊</td>
+  <td><a class="tel" href="tel:025-52335777">025-52335777</a></td>
+</tr>
+<tr>
+  <td>老燕皇南京菜（玄武湖店）</td>
+  <td>南京菜</td>
+  <td>—</td>
+  <td>¥79</td>
+  <td>玄武区板仓街1-1号（岗子村地铁站1号口步行120米）</td>
+  <td><a class="tel" href="tel:025-85460599">025-85460599</a></td>
+</tr>
+<tr>
+  <td>江南晓菜（玄武湖板仓街店）</td>
+  <td>江南菜</td>
+  <td>—</td>
+  <td>¥81</td>
+  <td>玄武区板仓街9号（岗子村地铁站1号口步行460米）</td>
+  <td><a class="tel" href="tel:025-87776499">025-87776499</a></td>
+</tr>
+<tr>
+  <td>鸽味轩粤菜小馆（高楼门总店）</td>
+  <td>粤菜</td>
+  <td>—</td>
+  <td>¥93</td>
+  <td>玄武区高楼门6号（凯瑟琳广场西北）</td>
+  <td><a class="tel" href="tel:025-83350008">025-83350008</a> / <a class="tel" href="tel:18061484343">18061484343</a></td>
+</tr>
+<tr>
+  <td>本家韩国烤肉（维景国际店）</td>
+  <td>韩式烤肉</td>
+  <td>—</td>
+  <td>¥119</td>
+  <td>玄武区中山东路319号维景国际大酒店B1层</td>
+  <td><a class="tel" href="tel:025-84469190">025-84469190</a></td>
+</tr>
+<tr>
+  <td>泰狮（金鹰店）</td>
+  <td>泰餐</td>
+  <td>—</td>
+  <td>¥150</td>
+  <td>玄武区金鹰北馆（珠江路地铁站出入口步行110米）</td>
+  <td><a class="tel" href="tel:025-88802430">025-88802430</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="sec-14">江宁 / 建邺 / 栖霞 / 雨花台（10 家）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>餐厅名称</th>
+  <th>菜系</th>
+  <th>推荐菜品</th>
+  <th>人均价格</th>
+  <th>地址</th>
+  <th>联系电话</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>明丰小渔馆（明月路店）</td>
+  <td>苏北土菜</td>
+  <td>清蒸鲈鱼、昂刺鱼烧豆腐、招牌鱼头泡饭</td>
+  <td>¥87</td>
+  <td>江宁区明月路76号</td>
+  <td><a class="tel" href="tel:025-52287107">025-52287107</a> / <a class="tel" href="tel:17705151877">17705151877</a></td>
+</tr>
+<tr>
+  <td>江宁肚包鸡（宏运大道店）</td>
+  <td>家常菜</td>
+  <td>特色肚包鸡、锅巴</td>
+  <td>¥74–76</td>
+  <td>江宁区东山街道宏运大道4603号</td>
+  <td><a class="tel" href="tel:18112931922">18112931922</a></td>
+</tr>
+<tr>
+  <td>乡村小居土菜馆（汤山店）</td>
+  <td>农家土菜</td>
+  <td>神马鱼头王、土鸡野菜</td>
+  <td>¥76</td>
+  <td>江宁区汤山街道汤泉西路122号（汤山西站往东80米）</td>
+  <td><a class="tel" href="tel:13851517911">13851517911</a> / <a class="tel" href="tel:15951713057">15951713057</a></td>
+</tr>
+<tr>
+  <td>晶丽海鲜自助餐厅（百家湖 1912 店）</td>
+  <td>海鲜自助</td>
+  <td>香煎大明虾、生蚝、三文鱼</td>
+  <td>¥174</td>
+  <td>江宁区佳湖东路百家湖1912街区16号楼4楼</td>
+  <td><a class="tel" href="tel:025-86195877">025-86195877</a></td>
+</tr>
+<tr>
+  <td>艺味深尝（云锦路店）</td>
+  <td>川菜小馆</td>
+  <td>现炒家常川菜</td>
+  <td>¥89</td>
+  <td>建邺区云锦路38号万达东坊7栋1层底商</td>
+  <td><a class="tel" href="tel:18123489927">18123489927</a></td>
+</tr>
+<tr>
+  <td>花迹（富春江东街店）</td>
+  <td>创意中餐</td>
+  <td>—</td>
+  <td>¥118</td>
+  <td>建邺区富春江东街81-1、81-3号至5号</td>
+  <td><a class="tel" href="tel:025-87775959">025-87775959</a> / <a class="tel" href="tel:15358182228">15358182228</a></td>
+</tr>
+<tr>
+  <td>桥苑餐厅</td>
+  <td>地方菜</td>
+  <td>—</td>
+  <td>¥102</td>
+  <td>鼓楼区宝塔桥东街5号（榜单归入栖霞区）</td>
+  <td><a class="tel" href="tel:025-58701006">025-58701006</a></td>
+</tr>
+<tr>
+  <td>贵州苗乡牛肉馆</td>
+  <td>贵州菜</td>
+  <td>贵州黄牛肉</td>
+  <td>¥98</td>
+  <td>栖霞区仙隐北路12号亚东商业广场A7-1-1室</td>
+  <td><a class="tel" href="tel:025-85665977">025-85665977</a> / <a class="tel" href="tel:17768115977">17768115977</a></td>
+</tr>
+<tr>
+  <td>阿胜海鲜小馆</td>
+  <td>海鲜</td>
+  <td>—</td>
+  <td>¥162</td>
+  <td>雨花台区长虹路虹悦后街3楼（金陵大碗皮肚面楼上）</td>
+  <td><a class="tel" href="tel:18512526382">18512526382</a></td>
+</tr>
+<tr>
+  <td>牛总店贵州黄牛肉馆（板桥店）</td>
+  <td>贵州菜</td>
+  <td>黄牛肉火锅</td>
+  <td>¥98</td>
+  <td>雨花台区弘阳大道弘阳装饰城D2-108-114号</td>
+  <td><a class="tel" href="tel:15952036307">15952036307</a> / <a class="tel" href="tel:17372288831">17372288831</a></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>高淳区另有 2 家上榜，公开榜单表格未披露店名，完整名单以大众点评 App「2026 必吃榜·南京」页面为准。★ = 同时登上必吃榜与必比登的「双榜认证」餐厅（共 5 家）。</p>
+</blockquote>
+<hr />
+<h2 class="sec-title" id="sec-15">七、附录 B｜2026 沪苏浙米其林指南 · 南京「必比登推介」全名单（21 家）</h2>
+<blockquote>
+<p>2026 年 4 月 9 日发布，南京 41 家上榜（4 一星 + 16 指南入选 + 21 必比登）。必比登主打「高素质且经济实惠的地方风味」。人均标「约」者为估算或区间，以门店实际为准。地址与电话核自米其林指南、大众点评门店页及公开商户信息，出行前建议复核。★ = 双榜认证。</p>
+</blockquote>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>餐厅名称</th>
+  <th>菜系</th>
+  <th>推荐菜品</th>
+  <th>人均价格</th>
+  <th>地址</th>
+  <th>联系电话</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>李记清真馆 ★</td>
+  <td>清真小吃/点心</td>
+  <td>牛肉锅贴、牛肉馄饨、牛肉烧卖</td>
+  <td>¥28</td>
+  <td>秦淮区朝天宫街道评事街打钉巷1号</td>
+  <td><a class="tel" href="tel:025-52257736">025-52257736</a></td>
+</tr>
+<tr>
+  <td>小潘记鸭血粉丝汤 ★</td>
+  <td>鸭血粉丝汤</td>
+  <td>全套鸭血粉丝汤、鸭舌、锅巴</td>
+  <td>¥35</td>
+  <td>秦淮区中山东路198号龙台国际大厦1楼</td>
+  <td><a class="tel" href="tel:18112936358">18112936358</a></td>
+</tr>
+<tr>
+  <td>芳婆糕团店</td>
+  <td>金陵小吃</td>
+  <td>乌饭团、酒酿元宵、糖芋苗、老卤蛋、芳婆糕</td>
+  <td>¥13–15</td>
+  <td>秦淮区王府大街50号</td>
+  <td><a class="tel" href="tel:025-84204310">025-84204310</a></td>
+</tr>
+<tr>
+  <td>顾家包子</td>
+  <td>蟹黄汤包/小笼</td>
+  <td>蟹黄小笼包、菊叶小笼包、鲜肉小笼包</td>
+  <td>¥15–20（约）</td>
+  <td>秦淮区五福街49号（另有建邺区茶南大街拓园东小区店）</td>
+  <td><a class="tel" href="tel:13401911137">13401911137</a> / <a class="tel" href="tel:18118840016">18118840016</a></td>
+</tr>
+<tr>
+  <td>好婆汤包</td>
+  <td>汤包</td>
+  <td>鲜肉汤包、鸭血粉丝汤</td>
+  <td>¥20–30（约）</td>
+  <td>玄武区太平北路35-2号（大行宫地铁站5号口步行130米）</td>
+  <td><a class="tel" href="tel:13814014450">13814014450</a> / <a class="tel" href="tel:15996336608">15996336608</a></td>
+</tr>
+<tr>
+  <td>徐建萍汤包（热河南路）</td>
+  <td>汤包</td>
+  <td>鸡鸣配方汤包、赤豆元宵</td>
+  <td>¥20–30（约）</td>
+  <td>鼓楼区热河南路37号-1（热河南路幼儿园对面）</td>
+  <td><a class="tel" href="tel:18251840468">18251840468</a></td>
+</tr>
+<tr>
+  <td>金陵汪家馄饨（集庆路）</td>
+  <td>馄饨</td>
+  <td>大馄饨、咸酥烧饼</td>
+  <td>¥15–20（约）</td>
+  <td>秦淮区集庆路123号</td>
+  <td>13912991127（与124号汪家馄饨同街）</td>
+</tr>
+<tr>
+  <td>金陵杨家馄饨店（曹都巷）</td>
+  <td>馄饨</td>
+  <td>鲜肉馄饨、鸭血粉丝汤</td>
+  <td>¥15–20（约）</td>
+  <td>秦淮区曹都巷1-1号（近明瓦廊）</td>
+  <td><a class="tel" href="tel:13951934723">13951934723</a> / <a class="tel" href="tel:15951955130">15951955130</a></td>
+</tr>
+<tr>
+  <td>崔姐小吃</td>
+  <td>鸭血粉丝汤</td>
+  <td>老鸭汤鸭血粉丝、鸭油饼、赤豆元宵</td>
+  <td>¥15–20</td>
+  <td>鼓楼区和燕路195号（红山动物园北门、地铁2号口步行330米）</td>
+  <td><a class="tel" href="tel:13776632768">13776632768</a></td>
+</tr>
+<tr>
+  <td>致和老鸭粉丝汤</td>
+  <td>鸭血粉丝汤</td>
+  <td>招牌全套老鸭粉丝汤（¥22）、鸭油酥烧饼</td>
+  <td>¥17–22</td>
+  <td>秦淮区长白街51-53号（建康新村）</td>
+  <td><a class="tel" href="tel:15371019010">15371019010</a> / <a class="tel" href="tel:18913837014">18913837014</a></td>
+</tr>
+<tr>
+  <td>正清牛肉锅贴店</td>
+  <td>牛肉锅贴</td>
+  <td>牛肉锅贴、牛肉馄饨、牛肉汤</td>
+  <td>¥20–25（约）</td>
+  <td>鼓楼区中央门街道江西路2-1号（新模范马路地铁站2号口步行260米）</td>
+  <td><a class="tel" href="tel:13390900198">13390900198</a></td>
+</tr>
+<tr>
+  <td>无名老卤面</td>
+  <td>老卤面</td>
+  <td>大肉面、大肠面、小排面（配雪菜）</td>
+  <td>¥20–25</td>
+  <td>秦淮区中华路533号（中华门总店）</td>
+  <td><a class="tel" href="tel:13913913429">13913913429</a></td>
+</tr>
+<tr>
+  <td>三百碗宝应长鱼面 ★</td>
+  <td>特色面食</td>
+  <td>农家红炒长鱼面、红烧长鱼干拌、鳝骨汤</td>
+  <td>¥41</td>
+  <td>玄武区板仓街119-2号（钟麓花园东南门对面）</td>
+  <td><a class="tel" href="tel:18205160226">18205160226</a> / <a class="tel" href="tel:17712410226">17712410226</a></td>
+</tr>
+<tr>
+  <td>囿面</td>
+  <td>特色面食</td>
+  <td>传统手擀面</td>
+  <td>¥20–30（约）</td>
+  <td>鼓楼区中央路139号</td>
+  <td><a class="tel" href="tel:13915978813">13915978813</a></td>
+</tr>
+<tr>
+  <td>馨方园食府</td>
+  <td>传统中餐/金陵菜</td>
+  <td>手工牛肉煎饺、老南京鲍鱼烧鸡、砂锅鱼头汤、金陵双臭</td>
+  <td>¥69</td>
+  <td>秦淮区朝天宫街道堂子街57-108室（堂子街与罗廊路交界口）</td>
+  <td><a class="tel" href="tel:025-86591901">025-86591901</a></td>
+</tr>
+<tr>
+  <td>强烨饭店（长白街）</td>
+  <td>私房菜/江苏菜</td>
+  <td>鸭舌田鸡嘟嘟煲、抽炝腰花、臭豆腐煲、糖醋肋排</td>
+  <td>¥133</td>
+  <td>秦淮区五老村街道长白街636号（国家电网对面）</td>
+  <td><a class="tel" href="tel:025-84459099">025-84459099</a> / <a class="tel" href="tel:13915973379">13915973379</a></td>
+</tr>
+<tr>
+  <td>侯品小苑（老门东张家衙）</td>
+  <td>淮扬菜/金陵菜</td>
+  <td>金陵盐水妙龄乳鸽、淮扬三套鸭、松鼠桂鱼</td>
+  <td>¥149</td>
+  <td>秦淮区老门东张家衙</td>
+  <td><a class="tel" href="tel:025-82263316">025-82263316</a></td>
+</tr>
+<tr>
+  <td>广迎居·老正兴</td>
+  <td>传统中餐/京苏大菜</td>
+  <td>响油鳝糊、腐乳肉、烧圈子、砂锅鱼头、八宝葫芦鸭</td>
+  <td>¥139</td>
+  <td>秦淮区应天东街2号一楼五号（应天大街总店；旧址秦虹路85号）</td>
+  <td><a class="tel" href="tel:13770609038">13770609038</a></td>
+</tr>
+<tr>
+  <td>富临轩（集庆门大街）</td>
+  <td>本土私房菜/江苏菜</td>
+  <td>招牌牛筋骨、经典凉粉</td>
+  <td>¥100–130（约）</td>
+  <td>建邺区集庆门大街188号（凤栖路侧）</td>
+  <td><a class="tel" href="tel:025-52267778">025-52267778</a> / <a class="tel" href="tel:18013954819">18013954819</a></td>
+</tr>
+<tr>
+  <td>都市里的乡村</td>
+  <td>家常江浙菜/土菜</td>
+  <td>烧软兜、盐水肥肠、肚包鸡、莴笋炝腰丝</td>
+  <td>¥164–175</td>
+  <td>鼓楼区青云巷26号101室</td>
+  <td><a class="tel" href="tel:025-83242263">025-83242263</a></td>
+</tr>
+<tr>
+  <td>迟慢厨房 ★</td>
+  <td>特色中餐/江浙土菜</td>
+  <td>家烧生态深水大黄鱼、黄鱼捞饭、功夫牛排煲</td>
+  <td>¥112–134</td>
+  <td>玄武区北安门街后宰门西村95号南京科技金融园</td>
+  <td><a class="tel" href="tel:025-57578585">025-57578585</a></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>★ = 双榜认证。米其林官网标注价格档位：¥ 为经济实惠，¥¥ 为中等。新晋 6 家为崔姐小吃、无名老卤面、致和老鸭粉丝汤、顾家包子、正清牛肉锅贴店、富临轩。</p>
+</blockquote>
+<hr />
+<h2 class="sec-title" id="sec-16">八、附录 C｜元旦三天（1/1–1/3）南京正在进行的活动</h2>
+<blockquote>
+<p>只列 <strong>1 月 1 日—3 日实际进行</strong>的项目，不含仅在 12/31 跨年夜的场次（如紫金塔 1000 架无人机、长江路零点博物馆、大报恩寺零点点灯等）。活动可能调整或遇雨暂停，出行前以「南京文旅」「南京本地宝」及各场馆官方公告为准。</p>
+</blockquote>
+<h3 id="sec-17">✅ 已排入本次行程</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>地点</th>
+  <th>内容（1/1–1/3）</th>
+  <th>费用</th>
+  <th>推荐原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>玄武招商花园城（大壮观路69号）</strong></td>
+  <td>1/1 16:15「入梦两京 赴新岁」游园会：明制汉服 NPC 对暗号领「大明宝钞」换非遗市集/投壶/蹴鞠/捶丸、香囊/编绳/漆扇 DIY、免费古风妆造、「2027 上上签」刮刮卡 100% 中奖；12:00–21:00</td>
+  <td><strong>免费</strong>（消费另计）</td>
+  <td>室内避寒、孩子能动手、餐饮齐全；放在 Day1 城北北上线之后、灯会之前作「文化+商业」缓冲，若赶时间可缩短或挪 Day3 上午</td>
+</tr>
+<tr>
+  <td><strong>白鹭洲公园 · 第41届秦淮灯会主会场</strong></td>
+  <td>1/1 18:30 夜场；主题「一灯入明」，复原《上元灯彩图》，近 80 组灯、上万盏花灯，17:00–23:00 亮灯（22:00 停检）；另有夫子庙大成殿、科举博物馆、老门东分会场</td>
+  <td>成人 ¥88、优待 ¥53、<strong>2大1小家庭票 ¥199</strong>、属羊 ¥48（以官方购票页为准，另有 ¥80/¥100 等口径）</td>
+  <td>南京元旦最具代表性的民俗盛事，明代上元灯景视觉冲击强，6 岁孩子难忘；Day1 收尾，20:30 可回酒店</td>
+</tr>
+<tr>
+  <td><strong>熙南里街区（中山南路400号）</strong></td>
+  <td>1/2 18:00–20:30《南都梦华》演绎表演、17:30–20:30 胡小石新年主题歌会（大板巷口）；1/1 18:00–20:30《熙南有戏·南都梦华》、1/3 17:30–20:30 歌会；甘熙宅第、非遗传习馆、赫本特展、「新年你最红」打卡</td>
+  <td><strong>街区免费</strong>，展馆与演出另计/遇雨暂停</td>
+  <td>文化（晚清民居+非遗）+ 商业（商户套餐+餐饮）+ 元旦连续演出三合一；18:00 场正好衔接晚饭，不熬夜</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="sec-18">🔄 备选可加（按亲子适配与顺路程度排序）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>地点</th>
+  <th>内容（1/1–1/3）</th>
+  <th>费用</th>
+  <th>推荐原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>大报恩寺遗址景区</strong></td>
+  <td>12/31–1/3「登塔接好运·大明祈福年」：南画廊「千灯市集」（云锦、拓福、鱼灯、糖画）、大明 NPC（朱瞻基、郑和）互动赚「大明宝钞」抵消费、大明衣冠秀、<strong>1/1–1/3 每日亮灯仪式</strong>（塔前广场）；8:30–20:00（19:30 停检）</td>
+  <td>早鸟成人 ¥69、双人 ¥128（原价 ¥90/¥180）</td>
+  <td>与白鹭洲/老门东同片区，NPC 互动赚宝钞对 6 岁孩子极有吸引力，室内外结合；可替换 Day1 灯会或加在 Day1 傍晚</td>
+</tr>
+<tr>
+  <td><strong>南京博物院</strong></td>
+  <td>1/1–1/2 延时至 20:00（19:00 停入），1/3 恢复 9:00–17:00；傅抱石《九歌》人物画展、陈之佛诞辰 130 周年、陕西皮影艺术展、苏秀非遗空间等</td>
+  <td><strong>免费</strong>，提前 7 天 18:00 放票、实名分段预约</td>
+  <td>免费高质量、室内避寒、延时开放；下雨或太冷时的最佳替补，离酒店约 20 分钟车程</td>
+</tr>
+<tr>
+  <td><strong>美利广场</strong></td>
+  <td>1/1–1/3 每天 15:00 中庭「非遗手作工坊」（吹糖人、糖画、草编、捏泥人）+「元旦手工课堂」（1/1 毛线坐垫、1/2 毛线台灯、1/3 石膏彩绘）；拾趣捡瓷市集至 1/5</td>
+  <td><strong>免费</strong></td>
+  <td>纯动手亲子项目，室内免费，6 岁孩子适配度高；适合天气差时替换户外段</td>
+</tr>
+<tr>
+  <td><strong>南京市博物馆（朝天宫）</strong></td>
+  <td>「衣冠南渡——从西晋到东晋」特展，展至 1/4</td>
+  <td>免费（需先购大门票并预约）</td>
+  <td>离熙南里、升州路必吃榜小吃很近，可与 Day2 傍晚顺路串联</td>
+</tr>
+<tr>
+  <td><strong>江苏省美术馆新馆（长江路333号）</strong></td>
+  <td>「浮影众姝——水印版画作品展」，12/23–1/23</td>
+  <td>免费需预约</td>
+  <td>注意与 Day2 已排的**江苏省美术陈列馆（长江路 266 号，原国立美术陈列馆，免费免预约、凭身份证刷卡）**是两个馆；新馆看展可另择时</td>
+</tr>
+<tr>
+  <td><strong>玄武湖 / 环湖区域</strong></td>
+  <td>1/1 起环湖「冬暖」活动：玄武湖开跑节、梅花展、春联展、民俗巡游、冬季观鸟线路；「票证引宁·惠享环湖」5.0 上线，凭票享百项权益</td>
+  <td>公园免票</td>
+  <td>免费开阔，天气好可带娃散步观鸟；离酒店约 13km，Day3 上午可替换灵谷</td>
+</tr>
+<tr>
+  <td><strong>南部新城 · 秦淮湾文化客厅</strong></td>
+  <td>1/1–1/3「黄小厨·我们在一起就是好玩儿」市集 + 野苔新年特别场（19 组乐队）</td>
+  <td>市集免费，演出 ¥32–66</td>
+  <td>喜欢音乐与市集氛围可加，带娃建议只逛白天市集</td>
+</tr>
+<tr>
+  <td><strong>无想水镇（溧水）</strong></td>
+  <td>1/1–1/3「无想贺岁·狮舞迎新」：1/1 10:00/14:00 舞狮《瑞狮祈福》、舞蹈《凤起金陵》《春颂》，全天「无想纳福」</td>
+  <td>城隍庙免门票，景区 9:30–21:00</td>
+  <td>舞狮民俗氛围足，但距主城较远，仅作远途备选</td>
+</tr>
+<tr>
+  <td><strong>桥北弘阳广场 / 金象城</strong></td>
+  <td>美食市集至 1/3（40 余摊位）；1/1–1/2 南京首演亲子剧《造梦大师之山海传说》+ 心愿游园会集章；1/1 14:00–17:00 金象城「雅艺千年·时空开卷」AI 阅读游园会（领铜钱走六坊、串珠/翻花/捏生肖）</td>
+  <td>市集免费，演出另购票</td>
+  <td>江北亲子剧与手作集章，若住江北或想加一场儿童剧可考虑</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 class="sec-title" id="sec-19">九、附录 D｜备选 Citywalk 路线库（按核实结果整理，自行择机调整）</h2>
+<blockquote>
+<p>这三条路线<strong>不占三天主线</strong>，供你按现场天气、体力与排队情况自行替换或加走。下列开放时间、票价、交通均按 2026-12-26 核实口径整理，2027 元旦临时调整以官方当日公告为准。</p>
+</blockquote>
+<h3 id="sec-20">D1｜宁浦线轮渡 + 浦口火车站街区（半天，怀旧跨江）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>项目</th>
+  <th>核实信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>起点</td>
+  <td><strong>中山码头</strong>（老南京叫下关码头），鼓楼区中山北路 643 号；可刷金陵通/市民卡及交通联合卡上船，和坐公交一样方便</td>
+</tr>
+<tr>
+  <td>航线与船</td>
+  <td>中山码头 ↔ <strong>浦口码头</strong>（临江路 5 号），横渡长江约 <strong>15 分钟</strong>；船分两层，一楼停自行车/电动车，二楼可坐着看江景，靠窗视野好</td>
+</tr>
+<tr>
+  <td>班次与票价</td>
+  <td>2026/10/1 起冬令时 <strong>06:00–19:00</strong>；周末节假日 6:00–7:00 每小时一班、其余每 30 分钟一班，全天 52 班。投币成人 <strong>¥2</strong>，刷金陵通/市民卡优惠至 <strong>¥1</strong>，学生卡/敬老卡 ¥0.5，70 岁以上免费，自行车/电瓶车 ¥1</td>
+</tr>
+<tr>
+  <td>终点周边</td>
+  <td>下船不远即翻新过的<strong>浦口火车站街区</strong>（2024/10/11 开街，2026/5/13 恢复「浦口站」原名），老月台、老站房保留，按「修旧如旧」修缮 24 栋老建筑，设书店、咖啡、文创；风雨连廊直通浦口码头。这里是朱自清《背影》父子送别取景地（1918 年从下关坐轮渡过江再去浦口站乘火车），有铜像、语文课本墙、橘子元素，顺着江边走很出片</td>
+</tr>
+<tr>
+  <td>人流提醒</td>
+  <td>晴好周末单日约 1.4–1.6 万人次，高峰排队长、不超载，<strong>上午客流较小</strong>；建议错峰并查「南京轮渡有限公司」公众号</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="sec-21">D2｜城南出逃线（上午）+ 城北北上线（下午）</h3>
+<p><strong>第一段：城南出逃线（上午）</strong> — 扇骨营 → 东水关 → 玄津桥 → 西安门 → 午朝门（明故宫）</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>点位</th>
+  <th>核实信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>扇骨营</td>
+  <td>起点，拍路牌打卡；古时折扇扇骨作坊聚集地</td>
+</tr>
+<tr>
+  <td>东水关遗址公园</td>
+  <td>龙蟠中路 408 号，秦淮河入城水门，公园<strong>免费</strong>；地铁 <strong>5 号线通济门站已于 2025/8/6 开通</strong>，步行约 628 米可达。登城墙另收费（东水关–集庆门段 ¥50，8:30–17:00）；公园精确开放时段未核实</td>
+</tr>
+<tr>
+  <td>玄津桥</td>
+  <td>西安门外约 80 米，明初三孔石拱桥，<strong>免费、全天开放</strong>，东南侧灌木丛里有明代原桥栏和石狮残件；地铁 2 号线西安门站 2 号口步行可达</td>
+</tr>
+<tr>
+  <td>西安门</td>
+  <td>龙蟠中路 202 号，南京现存唯一的明代皇城城门，遗址公园<strong>免费</strong>，门洞一站东边皇城、西边秦淮</td>
+</tr>
+<tr>
+  <td>午朝门·明故宫遗址</td>
+  <td>公园<strong>免费</strong>，06:00–21:00（20:30 停入），展陈馆 09:00–17:00，艺术馆各 ¥3；站在午门门洞往北看一眼望穿皇城，柱础石刻还在。<strong>强制预约要求各平台口径不一，建议提前线上确认</strong></td>
+</tr>
+<tr>
+  <td>串联距离</td>
+  <td>东水关→玄津桥约 2.2km/33 分，玄津桥→西安门约 0.3km/4 分，西安门→午朝门约 1.4km/21 分，全程约 4km，顺序合理</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>第二段：城北北上线（下午）</strong> — 玄武湖梁洲（黄册库）→ 菱洲 → 樱洲 → 鸡鸣寺 → 武庙闸 → 神策门</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>点位</th>
+  <th>核实信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>玄武湖梁洲·黄册库遗址展馆</td>
+  <td>明代国家档案馆原址，1:1 还原库房，镇馆之宝「后湖界石」；<strong>9:00–16:30、16:30 闭馆</strong>（属实），每月最后一周周二闭馆，<strong>免费</strong>，免费讲解 10:45/15:15。<strong>下午先去，别太晚</strong></td>
+</tr>
+<tr>
+  <td>菱洲 → 樱洲</td>
+  <td>玄武湖 2010 年起<strong>免门票</strong>，五洲 11 月–次年 3 月 6:00–21:00；沿环洲步道走，樱洲草坪开阔最好逛，菱洲历史感最重</td>
+</tr>
+<tr>
+  <td>鸡鸣寺</td>
+  <td>约 7:30–17:00（16:45 停入），门票 <strong>¥10</strong> 含三炷香、特殊日期 ¥15，可现场或当天分时段预约；与玄武湖、紫峰大厦同框拍照</td>
+</tr>
+<tr>
+  <td>武庙闸</td>
+  <td>玄武湖北侧，网红「孤独的树」打卡点；武庙闸历史文化展馆 <strong>9:00–16:30</strong>，每月最后一周周二闭馆，免费</td>
+</tr>
+<tr>
+  <td>神策门（和平门）</td>
+  <td>神策门公园免费；<strong>神策门–太平门段城墙 ¥30</strong>（8:30–17:00、17:00 停售），旧资料「单参观神策门 ¥5」以现行 ¥30 为准</td>
+</tr>
+<tr>
+  <td>清凉门（延伸项）</td>
+  <td>虎踞路 59 号，清凉门–中央门段免费全天开放，与石头城/国防园约 1.1km；<strong>但距神策门/玄武湖约 5–7km，在城西，不属同一紧凑步行段</strong></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>实用 tips</strong>：交通以地铁 + 步行为主，玄武湖附近可骑共享单车环湖；基本零门票（仅鸡鸣寺 ¥10、可选登城墙 ¥30–50）；紧凑一天能刷完，<strong>建议分两天更从容</strong>；美食桂花糖芋苗、鸭血粉丝汤、牛肉锅贴，夫子庙和湖南路狮子桥都能吃。</p>
+</blockquote>
+<h3 id="sec-22">D3｜长江路 citywalk 补充段（毗卢寺 → 梅园新村 → 长江路 → 网巾市 → 胜利咖啡馆）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>点位</th>
+  <th>核实信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>毗卢寺</td>
+  <td>汉府街 4 号，¥20，6:30–17:00（另有 8:00–17:00 说法，以现场为准）</td>
+</tr>
+<tr>
+  <td>梅园新村纪念馆</td>
+  <td>汉府街 18-1 号，<strong>免费</strong>，9:00–17:30，周一闭馆，有分时预约</td>
+</tr>
+<tr>
+  <td>长江路 / 网巾市</td>
+  <td>与 Day2 主线衔接，步行串联合理</td>
+</tr>
+<tr>
+  <td>胜利咖啡馆</td>
+  <td>在<strong>新街口中山路 75 号福昌饭店 1–2 楼</strong>（2026 年初重开，09:30–21:30），距网巾市约 <strong>1.5–2km 需折返，非顺路</strong>；只作可选延伸，不纳入 Day2 主线</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>周一很多店会闭馆，走补充段前先看好时间；长江路主线（总统府→美术陈列馆→人民大会堂→红庙）已在 Day2 排定，此处仅作加走参考。</p>
+</blockquote>
+<hr />
+<p><em>初次资料核查：2026-12-25；路线与开放信息核实及修订：2026-12-26。活动、票价、门店地址与电话以出行当日官方公告及门店实际信息为准。</em></p>
+
+</main>
+<footer>
+  <span>南京元旦三日自驾行程单 · 资料核查 2026-12-25 / 路线核实 2026-12-26</span>
+  <span><a href="#" onclick="window.scrollTo(0,0);return false;">回到顶部 ↑</a> · <a href="#" onclick="window.print();return false;">打印 / 存 PDF</a></span>
+</footer>
+<script>
+(function(){
+  // 1) Day tabs
+  var tl = document.querySelector('section#sec-2') || null;
+  var allH3 = Array.prototype.slice.call(document.querySelectorAll('h3'));
+  var dayHeads = allH3.filter(function(h){return /^Day [123]\b/.test(h.textContent.trim());});
+  if(dayHeads.length===3){
+    var tabs = document.createElement('div'); tabs.className='day-tabs';
+    var panels = [];
+    dayHeads.forEach(function(h,idx){
+      var key = 'Day ' + (idx+1);
+      var btn = document.createElement('button');
+      btn.className='day-tab'+(idx===0?' active':''); btn.textContent=h.textContent.trim();
+      btn.setAttribute('data-day',key);
+      btn.onclick=function(){
+        tabs.querySelectorAll('.day-tab').forEach(function(b){b.classList.remove('active');});
+        panels.forEach(function(p){p.classList.remove('active');});
+        btn.classList.add('active'); panels[idx].classList.add('active');
+      };
+      tabs.appendChild(btn);
+      var panel = document.createElement('div'); panel.className='day-panel'+(idx===0?' active':'');
+      var nodes=[]; var sib=h.nextElementSibling;
+      while(sib && sib.tagName!=='H3' && sib.tagName!=='HR'){nodes.push(sib); sib=sib.nextElementSibling;}
+      nodes.forEach(function(n){panel.appendChild(n);});
+      h.parentNode.insertBefore(panel,h); h.parentNode.removeChild(h);
+      panels.push(panel);
+    });
+    var first = dayHeads[0].parentNode; // detached; use panels[0].parentNode
+    panels[0].parentNode.insertBefore(tabs, panels[0]);
+  }
+  // 2) Restaurant filter
+  var tables = Array.prototype.slice.call(document.querySelectorAll('table'));
+  var restTables = tables.filter(function(t){
+    var th = t.querySelector('th');
+    return th && th.textContent.indexOf('联系电话')>=0;
+  });
+  if(restTables.length){
+    var firstTable = restTables[0];
+    var bar = document.createElement('div'); bar.className='filter-bar';
+    bar.innerHTML = '<input id="q" type="search" placeholder="搜索餐厅、菜系、推荐菜、地址或电话…">'+
+      '<select id="district"><option value="">全部区域</option><option value="秦淮">秦淮区</option><option value="鼓楼">鼓楼区</option><option value="玄武">玄武区</option><option value="江宁">江宁</option><option value="建邺">建邺</option><option value="栖霞">栖霞</option><option value="雨花台">雨花台</option><option value="鼓楼区宝塔桥">桥苑餐厅</option></select>'+
+      '<label><input id="star" type="checkbox"> 仅看双榜 ★</label>'+
+      '<span class="result-count" id="rc"></span>';
+    firstTable.parentNode.insertBefore(bar, firstTable);
+    var rows = [];
+    restTables.forEach(function(t){
+      Array.prototype.slice.call(t.querySelectorAll('tbody tr')).forEach(function(r){rows.push(r);});
+    });
+    function apply(){
+      var q = document.getElementById('q').value.trim().toLowerCase();
+      var d = document.getElementById('district').value;
+      var star = document.getElementById('star').checked;
+      var n=0;
+      rows.forEach(function(r){
+        var txt = r.textContent.toLowerCase();
+        var ok = (!q || txt.indexOf(q)>=0) && (!d || txt.indexOf(d)>=0) && (!star || txt.indexOf('★')>=0);
+        r.classList.toggle('hidden-row',!ok);
+        if(ok) n++;
+      });
+      document.getElementById('rc').textContent = '匹配 '+n+' / '+rows.length+' 家';
+    }
+    ['q','district','star'].forEach(function(id){document.getElementById(id).addEventListener('input',apply);});
+    apply();
+  }
+  // 3) Scroll spy
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var secs = links.map(function(a){return document.getElementById(a.getAttribute('data-nav'));});
+  function spy(){
+    var y = window.scrollY + 100, cur = 0;
+    secs.forEach(function(s,i){if(s && s.offsetTop <= y) cur=i;});
+    links.forEach(function(a,i){a.classList.toggle('active',i===cur);});
+  }
+  window.addEventListener('scroll',spy,{passive:true}); spy();
+})();
+</script>
+</body>
+</html>
